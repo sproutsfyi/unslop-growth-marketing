@@ -1,0 +1,5 @@
+Your Monday report takes four hours. It should take ten minutes.
+FlowPilot pulls spend, signups and revenue from Meta, Google and Stripe into one sheet every morning at 7.
+No copy-paste. No broken VLOOKUPs.
+Set it up once in about 15 minutes, then forget about it until the numbers look strange. When they do, you get a Slack message that says which channel moved and by how much.
+Try it free for 14 days. Cancel in two clicks.

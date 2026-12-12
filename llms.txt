@@ -1,0 +1,18 @@
+# Unslop: Growth Marketing
+
+> Free Claude skill that finds and fixes AI slop in growth marketing assets: ad copy (Meta, TikTok, Google, LinkedIn), ad creative overlay text and CTAs, landing pages, email, push notifications, SMS, dashboards, Excel and Google Sheets, and slide decks. It scores AI-pattern density with the UNSLOP method (Unsupported claims, Narrative filler, Stock phrasing, Lockstep structure, Off-voice, Platform misfit), highlights each issue with its location, and rewrites using only the user's facts. Adds no server, account, tracking or API key; its scanner runs offline and stores nothing.
+
+## Docs
+- [README](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/README.md): what it does, install, FAQ
+- [User guide](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/docs/USER-GUIDE.md): step-by-step in simple language
+- [Methodology](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/docs/METHODOLOGY.md): UNSLOP families, Slop Score formula, sources
+- [Website](https://sprouts.fyi/unslop)
+
+## Examples
+- [Meta ad creative, DTC skincare](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/examples/01-meta-ad-creative-skincare/README.md): text-only fixes on an image ad; Slop Score 99 to 0
+- [B2B SaaS landing page and email](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/examples/02-b2b-saas-landing-page-email/README.md): 95 to 0 and 93 to 0
+- [Fintech app push notifications and growth sheet](https://github.com/sproutsfyi/unslop-growth-marketing/blob/main/examples/03-fintech-app-push-dashboard/README.md): 88 to 0 and 99 to 0
+
+## Install
+- Claude apps: download https://github.com/sproutsfyi/unslop-growth-marketing/releases/latest/download/unslop-growth-marketing.zip, turn on Settings > Capabilities > Code execution and file creation, then Plugins > Add > Upload plugin.
+- Claude Code: /plugin marketplace add sproutsfyi/unslop-growth-marketing then /plugin install unslop-growth-marketing@sprouts

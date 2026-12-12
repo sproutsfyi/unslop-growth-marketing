@@ -1,0 +1,40 @@
+{
+  "asset": "pocketwren_reengagement_dec",
+  "format": "unslop developer handoff v1",
+  "notes": "Titles: title case, no end punctuation. Bodies: sentence case, full sentences. No app name, no balances or account numbers on the lock screen (Apple HIG: notifications). Send in the user's time zone. Promotional pushes only to users who opted in (App Store Review Guideline 4.5.4).",
+  "items": [
+    {
+      "id": "budget_ready",
+      "title": "Your December Budget Is Ready",
+      "title_chars": 29,
+      "body": "Rent, groceries and subscriptions are already sorted. See what's left to spend this month.",
+      "body_chars": 90,
+      "action_label": "See my budget",
+      "deep_link": "[ADD: deep link to the December budget screen]"
+    },
+    {
+      "id": "renewals_this_week",
+      "title": "{{sub_count|Your}} Subscriptions Renew This Week",
+      "title_chars_with_fallback": 34,
+      "body": "{{sub_total|Upcoming renewals}} due this week. Review them before they charge.",
+      "body_chars_with_fallback": 78,
+      "tokens": {
+        "sub_count": "number of subscriptions renewing in the next 7 days; fallback 'Your'",
+        "sub_total": "sum of those renewals with currency, e.g. $41.97; fallback 'Upcoming renewals'"
+      },
+      "action_label": "Review renewals",
+      "deep_link": "[ADD: deep link to the renewals list]"
+    },
+    {
+      "id": "low_balance",
+      "title": "Low Balance Alert",
+      "title_chars": 17,
+      "body": "An account dropped below the limit you set. Tap to see which one and your next bills.",
+      "body_chars": 85,
+      "action_label": "See account",
+      "deep_link": "[ADD: deep link to the account that crossed the limit]",
+      "hidden_preview_body": "Account alert"
+    }
+  ],
+  "slop_score": { "before": 88, "after": 0 }
+}

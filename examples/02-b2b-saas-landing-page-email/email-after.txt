@@ -1,0 +1,19 @@
+Subject: Your invoices wait 9 days. Ours wait 2.
+Preheader: How 340 finance teams cut approval time last year, and what it takes to set up.
+Hi {{first_name|there}},
+
+Most of the AP teams we talk to say the same thing: invoices are not slow to pay, they are slow to approve. They sit in inboxes and spreadsheets while someone chases a budget owner.
+
+Ledgerkite reads each invoice from your AP inbox, matches it to the PO and receipt, and sends it to the right approver in Slack. Approvers click once. Your team sees every step in one audit trail.
+
+Across our 340 customers, the median time from invoice to approval fell from 9.2 days to 2.1 days in 2025. Setup connects to NetSuite, Sage Intacct or QuickBooks Online.
+
+If that gap sounds familiar, book a 20-minute demo and bring a real invoice. We will run it through while you watch.
+
+Book your demo: https://ledgerkite.example/demo
+
+Maya Chen
+Head of Customer Success, Ledgerkite
+
+You are receiving this because you downloaded our AP benchmark report. Unsubscribe: https://ledgerkite.example/unsubscribe
+Ledgerkite Inc., 120 Front Street West, Toronto, ON M5J 2L7

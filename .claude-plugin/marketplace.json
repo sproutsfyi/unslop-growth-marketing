@@ -1,0 +1,14 @@
+{
+  "name": "sprouts",
+  "description": "Claude skills for growth marketing teams by Sprouts Ventures (sprouts.fyi).",
+  "owner": { "name": "Sprouts Ventures", "url": "https://sprouts.fyi" },
+  "plugins": [
+    {
+      "name": "unslop-growth-marketing",
+      "source": "./",
+      "description": "Find and fix AI slop in growth marketing assets: ads, creatives, landing pages, email, push, SMS, dashboards, sheets and decks.",
+      "category": "marketing",
+      "tags": ["ai-slop", "copywriting", "growth-marketing", "humanize", "marketing-qa"]
+    }
+  ]
+}
