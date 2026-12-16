@@ -3,7 +3,7 @@
   "displayName": "Unslop: Growth Marketing",
   "version": "1.0.0",
   "description": "Find and fix AI slop in ad copy, ad creative overlay text, landing pages, email, push, SMS, dashboards, spreadsheets and slide decks. Scores AI-pattern density with the UNSLOP method and rewrites to specific, human, on-brand, platform-ready work without inventing facts. Runs locally, stores nothing.",
-  "author": { "name": "Sprouts Ventures", "url": "https://sprouts.fyi" },
+  "author": { "name": "Sprouts", "url": "https://sprouts.fyi" },
   "homepage": "https://sprouts.fyi/unslop",
   "repository": "https://github.com/sproutsfyi/unslop-growth-marketing",
   "license": "MIT",

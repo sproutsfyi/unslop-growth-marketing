@@ -4,7 +4,7 @@ description: Finds and fixes AI slop in growth marketing work - ad copy (Meta, T
 license: MIT
 metadata:
   version: "1.0.0"
-  author: Sprouts Ventures (sprouts.fyi)
+  author: Sprouts (sprouts.fyi)
   homepage: https://sprouts.fyi/unslop
 ---
 
