@@ -160,6 +160,6 @@ tests/                            scanner and package tests (python3 -m unittest
 
 ## About
 
-Made by [Sprouts Ventures](https://sprouts.fyi), who build Claude skills and MCP tools for growth teams. Found a bug or a slop pattern we miss? [Open an issue](https://github.com/sproutsfyi/unslop-growth-marketing/issues).
+Made by [Sprouts](https://sprouts.fyi), who build Claude skills and MCP tools for growth teams. Found a bug or a slop pattern we miss? [Open an issue](https://github.com/sproutsfyi/unslop-growth-marketing/issues).
 
 Cite: see [CITATION.cff](CITATION.cff). Licence: [MIT](LICENSE).

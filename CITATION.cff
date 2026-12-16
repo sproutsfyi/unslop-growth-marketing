@@ -4,7 +4,7 @@ title: "Unslop: Growth Marketing"
 abstract: "A Claude skill that finds and fixes AI slop in growth marketing assets (ad copy, ad creative overlay text, landing pages, email, push notifications, SMS, dashboards, spreadsheets and slide decks) using the UNSLOP method and an offline scanner."
 type: software
 authors:
-  - name: "Sprouts Ventures"
+  - name: "Sprouts"
     website: "https://sprouts.fyi"
 version: 1.0.0
 date-released: 2026-12-12
