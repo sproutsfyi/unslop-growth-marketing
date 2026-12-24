@@ -1,8 +1,20 @@
 # Unslop: Growth Marketing (Claude skill)
 
+[![Tests](https://github.com/sproutsfyi/unslop-growth-marketing/actions/workflows/tests.yml/badge.svg)](https://github.com/sproutsfyi/unslop-growth-marketing/actions/workflows/tests.yml)
+[![Latest release](https://img.shields.io/github/v/release/sproutsfyi/unslop-growth-marketing)](https://github.com/sproutsfyi/unslop-growth-marketing/releases/latest)
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **Find and fix AI slop in growth marketing work.** Unslop is a free Claude skill that checks ad copy, ad creative overlay text, landing pages, emails, push notifications, SMS, dashboards, Excel and Google Sheets, and slide decks for the habits of unedited AI writing. It highlights every issue with its exact location, explains why it hurts, and gives back a fully fixed version that is specific, on-brand, platform-ready and fact-checked against your own material.
 
 It adds no server, account, API key or tracking of its own and stores nothing. Its scanner runs locally: on your computer in Claude Code, or in your chat's private sandbox in the Claude apps.
+
+Try it in Claude Code, with no account or API key:
+
+```bash
+npx skills add sproutsfyi/unslop-growth-marketing -g -a claude-code
+```
+
+Then ask: *"Unslop this ad: Unlock your most radiant skin with our revolutionary serum."* For claude.ai and the desktop app, see [Install](#install). (`skills` is a separate open-source installer that counts installs anonymously; the plugin commands under Install don't use it.)
 
 [Website](https://sprouts.fyi/unslop) · [Simple user guide](docs/USER-GUIDE.md) · [How the method works](docs/METHODOLOGY.md) · [Examples](#examples) · [FAQ](#faq)
 
@@ -158,8 +170,15 @@ tests/                            scanner and package tests (python3 -m unittest
 .claude-plugin/                   Claude Code plugin and marketplace manifests
 ```
 
+## More free skills from Sprouts
+
+- [ClipLens](https://github.com/sproutsfyi/cliplens): turns YouTube, TikTok and Instagram links into checked transcripts, exact quotes and growth insights. No key.
+- [Next Dollar](https://github.com/sproutsfyi/next-dollar): shows which channel, ad set or placement should get your next ad dollar.
+- [Creative Fatigue Decay Forecaster](https://github.com/sproutsfyi/creative-fatigue-decay-forecaster): shows which Meta ads are wearing out, why, and how many days each has left.
+- [Competitor Ad Copy Gap Analysis](https://github.com/sproutsfyi/competitor-ad-copy-gap-analysis): finds the hooks and objections competitors use on Meta and TikTok that you don't.
+
 ## About
 
-Made by [Sprouts](https://sprouts.fyi), who build Claude skills and MCP tools for growth teams. Found a bug or a slop pattern we miss? [Open an issue](https://github.com/sproutsfyi/unslop-growth-marketing/issues).
+Made by [Sprouts](https://sprouts.fyi), who build Claude skills and MCP tools for growth teams. Found a bug or a slop pattern we miss? [Open an issue](https://github.com/sproutsfyi/unslop-growth-marketing/issues/new/choose) or read [CONTRIBUTING.md](CONTRIBUTING.md). If Unslop caught something you would have shipped, a star helps other marketers find it.
 
 Cite: see [CITATION.cff](CITATION.cff). Licence: [MIT](LICENSE).
