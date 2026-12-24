@@ -1,0 +1,16 @@
+name: Report a slop pattern
+description: "A phrase, structure or claim Unslop should catch, or one it flags by mistake"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: q1
+    attributes:
+      label: "The pattern"
+      description: "Paste one real or made-up line that shows it."
+    validations:
+      required: true
+  - type: textarea
+    id: q2
+    attributes:
+      label: "Why it reads as slop, or why the flag is wrong"
+      description: "Say which channel it is for: ad, email, landing page, push, dashboard or deck."
